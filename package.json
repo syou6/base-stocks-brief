@@ -1,0 +1,15 @@
+{
+  "name": "base-stocks-brief",
+  "version": "0.1.0",
+  "description": "Read-only daily tokenized-stock brief agent for Base (Coinbase Tokenized Stocks API).",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "brief": "node src/cli.js",
+    "test": "node --test"
+  }
+}
