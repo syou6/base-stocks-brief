@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T01:08:57.872Z",
+  "token_count": 435,
+  "nav_priced_token_count": 13,
+  "flags": [],
+  "summary": {
+    "total_flags": 0,
+    "by_type": {},
+    "nav_move": 0,
+    "new_token": 0,
+    "multiplier_change": 0,
+    "supply_change": 0,
+    "paused": 0,
+    "nav_stale": 0
+  },
+  "brief_hash": "36e07b19a063fc1f27d43503cff304655889e13f28ee19514cbb4d48778610d8"
+}
